@@ -1,0 +1,29 @@
+{{ 'booking-button.css' | asset_url | stylesheet_tag }}
+
+<div class="booking-button" data-booking-button>
+  <a
+    class="booking-button__link"
+    href="/apps/book?service={{ block.settings.service_id | escape }}"
+    {% if block.settings.open_new_tab %}target="_blank" rel="noopener"{% endif %}
+    {{ block.shopify_attributes }}
+  >
+    {{ block.settings.button_label | default: 'Book Appointment' }}
+  </a>
+  {% if block.settings.service_id == blank %}
+    <p class="booking-button__hint">Set a Service ID in the theme editor (copy it from the Appointment Booking app → Services).</p>
+  {% endif %}
+</div>
+
+{% schema %}
+{
+  "name": "Book Appointment",
+  "target": "section",
+  "stylesheet": "booking-button.css",
+  "settings": [
+    { "type": "text", "id": "service_id", "label": "Service ID", "info": "Copy from Appointment Booking app > Services" },
+    { "type": "text", "id": "button_label", "label": "Button label", "default": "Book Appointment" },
+    { "type": "checkbox", "id": "open_new_tab", "label": "Open in new tab", "default": false }
+  ],
+  "presets": [{ "name": "Book Appointment" }]
+}
+{% endschema %}

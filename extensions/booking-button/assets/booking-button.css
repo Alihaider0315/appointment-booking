@@ -1,0 +1,7 @@
+.booking-button { margin: 1rem 0; }
+.booking-button__link {
+  display: inline-block; padding: 0.75rem 1.5rem; border-radius: 0.375rem;
+  background: #111; color: #fff; text-decoration: none; font-weight: 600;
+}
+.booking-button__link:hover { opacity: 0.85; }
+.booking-button__hint { color: #666; font-size: 0.875rem; }

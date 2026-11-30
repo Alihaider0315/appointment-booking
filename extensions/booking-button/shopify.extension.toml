@@ -1,0 +1,13 @@
+api_version = "2024-10"
+
+[[extensions]]
+name = "Booking Button"
+handle = "booking-button"
+type = "theme"
+uid = "booking-button-0001"
+
+  [[extensions.targeting]]
+  target = "section"
+
+  [extensions.capabilities]
+  block_templates = ["product", "page", "index"]
