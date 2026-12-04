@@ -14,7 +14,7 @@ subpath = "book"
 prefix = "apps"
 
 [webhooks]
-api_version = "2024-10"
+api_version = "2026-04"
 
   # Handled by: /app/routes/webhooks.app.uninstalled.tsx
   [[webhooks.subscriptions]]
