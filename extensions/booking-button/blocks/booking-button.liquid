@@ -9,6 +9,9 @@
   >
     {{ block.settings.button_label | default: 'Book Appointment' }}
   </a>
+  {% if block.settings.show_sub_note and block.settings.sub_note != blank %}
+    <p class="booking-button__sub-note">{{ block.settings.sub_note | escape }}</p>
+  {% endif %}
   {% if block.settings.service_id == blank %}
     <p class="booking-button__hint">Set a Service ID in the theme editor (copy it from the Appointment Booking app → Services).</p>
   {% endif %}
@@ -22,7 +25,9 @@
   "settings": [
     { "type": "text", "id": "service_id", "label": "Service ID", "info": "Copy from Appointment Booking app > Services" },
     { "type": "text", "id": "button_label", "label": "Button label", "default": "Book Appointment" },
-    { "type": "checkbox", "id": "open_new_tab", "label": "Open in new tab", "default": false }
+    { "type": "checkbox", "id": "open_new_tab", "label": "Open in new tab", "default": false },
+    { "type": "checkbox", "id": "show_sub_note", "label": "Show note under button", "default": true },
+    { "type": "text", "id": "sub_note", "label": "Note under button", "default": "No payment needed to book", "info": "Short reassurance shown under the button. Edit it to match your booking policy, or turn it off above." }
   ],
   "presets": [{ "name": "Book Appointment" }]
 }
