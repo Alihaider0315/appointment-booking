@@ -21,8 +21,11 @@ Built by Ali Haider (Digitrix) from Shopify's official Remix app template.
     (status `CONFIRMED`). Returns `409` on a slot conflict.
 - **Theme app extension** — `extensions/booking-button/`: a "Book
   Appointment" app block merchants add in the theme editor. Settings:
-  Service ID (copied from the Services page), button label, open-in-new-tab.
-  The button links to the app-proxy booking path `/apps/book`.
+  Service ID (copied from the Services page), button label, open-in-new-tab,
+  and an optional merchant-editable note under the button (default
+  "No payment needed to book", with a show/hide toggle) so merchants can
+  reassure customers or state their own booking policy. The button links
+  to the app-proxy booking path `/apps/book`.
 - **Scopes** — `read_products,write_products,read_orders,write_metafields`
   (see `shopify.app.toml`).
 
