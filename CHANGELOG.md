@@ -1,4 +1,15 @@
-# @shopify/shopify-app-template-remix
+# Appointment Booking
+
+## 2026-12-15
+
+- Theme block: added an optional merchant-editable note under the booking
+  button (default "No payment needed to book") with a show/hide toggle in
+  the theme editor, so merchants can reassure customers or state their own
+  booking policy.
+
+---
+
+# @shopify/shopify-app-template-remix (upstream template history)
 
 ## 2025.12.11
 
