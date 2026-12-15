@@ -5,3 +5,4 @@
 }
 .booking-button__link:hover { opacity: 0.85; }
 .booking-button__hint { color: #666; font-size: 0.875rem; }
+.booking-button__sub-note { margin: 0.5rem 0 0; color: #555; font-size: 0.875rem; }
